@@ -7,6 +7,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>tiguila</title>
 
+
+    <!-- This script is part of the GitHub Pages workaround for React Router. Its purpose is to restore the original URL after GitHub Pages redirects a user from a 404 page back to your React application. -->
+
+    <!-- One important distinction: replaceState() doesn't reload the application or render the component itself. React Router handles rendering based on the restored URL. -->
     <script>
       const redirect = window.location.search;
 
@@ -22,8 +26,6 @@
         );
       }
     </script>
-
-
 
   </head>
 

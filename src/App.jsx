@@ -8,8 +8,12 @@ import Experience from "./pages/Experience";
 import Home from "./pages/Home";
 import Navbar from "./pages/Navbar";
 import Projects from "./pages/Projects";
+import DataAnalysis from "./pages/Projects/DataAnalysis";
 import ReactFrontEnd from "./pages/Projects/ReactFrontEnd";
+import SocialMedia from "./pages/Projects/SocialMedia";
+
 import SpringBootBackend from "./pages/Projects/SpringBootBackend";
+import UAVSimulation from "./pages/Projects/UAVSimulation";
 
 function App() {
   return (
@@ -31,6 +35,28 @@ function App() {
               path="/projects/backend/spring-boot"
               element={<SpringBootBackend />}
             />
+
+
+            <Route
+              path="/projects/data-analysis"
+              element={<DataAnalysis />}
+            />
+            <Route
+              path="/projects/backend/social-blog"
+              element={<SocialMedia/>}
+            />
+            <Route
+              path="/projects/research/uav-simulation"
+              element={<UAVSimulation />}
+            />
+
+
+
+
+
+
+
+
 
             {/* Frontend Projects */}
             <Route

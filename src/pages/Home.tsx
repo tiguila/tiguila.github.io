@@ -1,4 +1,6 @@
+import { ArrowRight } from "lucide-react";
 import { useEffect } from "react";
+import { NavLink } from "react-router-dom";
 import { setPageTitle } from "../utils/setPageTitle";
 
 
@@ -34,19 +36,12 @@ function Home() {
         </p>
 
         <div className="mt-10 flex flex-wrap gap-4">
-          <a
-            href="/projects"
-            className="rounded-xl bg-blue-600 px-6 py-3 font-semibold text-white hover:bg-blue-700 transition-colors"
-          >
-            Explore My Work
-          </a>
-
-          <a
-            href="mailto:your-email@example.com"
-            className="rounded-xl border border-slate-300 dark:border-slate-700 px-6 py-3 font-semibold text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors"
-          >
-            Get in Touch
-          </a>
+          
+          <NavLink to="/projects"
+          className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-blue-600 text-white hover:bg-blue-700 transition-all duration-200">
+          Explore my work
+          <ArrowRight size={18} />
+        </NavLink>
         </div>
 
       </div>

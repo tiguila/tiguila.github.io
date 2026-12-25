@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+
+    <head>
+        <meta charset="UTF-8" />
+        <title>Redirecting...</title>
+        <script>
+            const path = window.location.pathname;
+            const search = window.location.search;
+            const hash = window.location.hash;
+
+            const base = "/react-portfolio";
+
+            const route = path.startsWith(base)
+                ? path.slice(base.length)
+                : path;
+
+            window.location.replace(
+                base + "/?/" + route + search + hash
+            );
+        </script>
+    </head>
+
+    <body></body>
+
+</html>

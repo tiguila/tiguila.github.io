@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+/* Enable class-based dark mode */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Custom theme colors used for the theme changer button */
+@theme {
+    --color-navy-950: #0f172a;
+    --color-navy-900: #1e293b;
+    --color-accent: #2563eb;
+    --color-accent-light: #60a5fa;
+}

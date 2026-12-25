@@ -44,7 +44,7 @@ function Navbar() {
     <header className="sticky top-0 z-50 px-4 py-3">
       <nav className="mx-auto max-w-6xl flex items-center justify-between rounded-2xl border border-slate-200/80 dark:border-slate-700/70 bg-white/80 dark:bg-slate-900/80 backdrop-blur-xl shadow-sm px-5 py-3">
 
-        {/* Logo */}
+        {/* Logo */}        
         <NavLink to="/" className="flex items-center">
           <svg
             viewBox="0 0 100 100"

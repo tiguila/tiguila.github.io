@@ -3,23 +3,18 @@ import { BrowserRouter, Route, Routes } from "react-router-dom";
 
 import { ThemeProvider } from "./context/ThemeContext";
 
-
-import Projects from "./pages/Projects";
-
 import About from "./pages/About";
 import Experience from "./pages/Experience";
 import Home from "./pages/Home";
 import Navbar from "./pages/Navbar";
+import Projects from "./pages/Projects";
 import ReactFrontEnd from "./pages/Projects/ReactFrontEnd";
 import SpringBootBackend from "./pages/Projects/SpringBootBackend";
-
-
-// Project Components
 
 function App() {
   return (
     <ThemeProvider>
-      <BrowserRouter>
+      <BrowserRouter basename={import.meta.env.BASE_URL}>
         <div className="min-h-screen bg-slate-50 dark:bg-navy-950 text-navy-950 dark:text-white transition-colors">
 
           <Navbar />
@@ -42,6 +37,9 @@ function App() {
               path="/projects/frontend/react-banking-app"
               element={<ReactFrontEnd />}
             />
+
+            {/* Unknown routes */}
+            <Route path="*" element={<Home />} />
 
           </Routes>
 

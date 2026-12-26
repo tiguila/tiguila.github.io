@@ -19,7 +19,8 @@ function Home() {
         </p>
 
         <h1 className="text-5xl sm:text-6xl md:text-7xl font-extrabold tracking-tight text-slate-900 dark:text-white">
-          Juan <span className="text-blue-600 dark:text-blue-400">Tiguila</span>
+          {/* Juan  */}
+          <span className="text-blue-600 dark:text-blue-400">Tiguila</span>
         </h1>
 
         <h2 className="mt-6 text-2xl sm:text-3xl md:text-4xl font-bold leading-snug text-slate-700 dark:text-slate-200">
